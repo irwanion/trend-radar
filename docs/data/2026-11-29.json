@@ -1,0 +1,355 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T07:53:09Z",
+ "demo": false,
+ "items": [
+  {
+   "keyword": "pohon natal",
+   "category": "Home decor & tools",
+   "score": 82,
+   "parts": {
+    "demand": 18.7,
+    "growth": 25.2,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 7.8
+   },
+   "growth_pct": 72,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    3.8,
+    0.0,
+    2.2,
+    4.0,
+    4.0,
+    7.7,
+    12.3,
+    13.5,
+    22.2,
+    28.4,
+    35.5,
+    49.4
+   ],
+   "related": [
+    "cara membuat pohon natal",
+    "bintang pohon natal",
+    "pohon natal terbaru"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 72% vs the previous 3 weeks",
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 13 days"
+   ],
+   "rank": 1
+  },
+  {
+   "keyword": "lem tembak",
+   "category": "Home decor & tools",
+   "score": 73,
+   "parts": {
+    "demand": 16.1,
+    "growth": 22.3,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 7.8
+   },
+   "growth_pct": 41,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    12.3,
+    10.5,
+    6.5,
+    10.5,
+    7.3,
+    12.5,
+    9.5,
+    11.1,
+    9.5,
+    13.9,
+    14.9,
+    18.1
+   ],
+   "related": [
+    "harga alat lem tembak kecil",
+    "cara memakai lem tembak",
+    "gambar lem tembak"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Searches up 41% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 13 days"
+   ],
+   "rank": 2
+  },
+  {
+   "keyword": "slow cooker",
+   "category": "Kitchen appliances",
+   "score": 72,
+   "parts": {
+    "demand": 9.0,
+    "growth": 23.2,
+    "commission": 9.0,
+    "competition": 15.0,
+    "content": 8.0,
+    "season": 7.8
+   },
+   "growth_pct": 50,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    26.6,
+    27.6,
+    1.6,
+    1.2,
+    3.4,
+    1.8,
+    1.4,
+    0.0,
+    2.6,
+    1.2,
+    5.0,
+    4.4
+   ],
+   "related": [
+    "slow cooker takahi",
+    "slow cooker adalah",
+    "fungsi slow cooker"
+   ],
+   "commission": 6,
+   "competition": "low",
+   "content": 4,
+   "why": [
+    "Searches up 50% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "Harbolnas 12.12 in 13 days"
+   ],
+   "rank": 3
+  },
+  {
+   "keyword": "cetakan kue",
+   "category": "Kitchen appliances",
+   "score": 71,
+   "parts": {
+    "demand": 10.3,
+    "growth": 21.3,
+    "commission": 13.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 7.8
+   },
+   "growth_pct": 35,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    3.2,
+    2.2,
+    3.0,
+    2.8,
+    7.1,
+    2.6,
+    1.2,
+    2.8,
+    3.8,
+    5.0,
+    7.1,
+    7.1
+   ],
+   "related": [
+    "cetakan kue pai",
+    "harga cetakan kue lumpur",
+    "cetakan kue nastar"
+   ],
+   "commission": 9,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 35% vs the previous 3 weeks",
+    "Good commission (~9%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 13 days"
+   ],
+   "rank": 4
+  },
+  {
+   "keyword": "lampu led strip",
+   "category": "Home decor & tools",
+   "score": 70,
+   "parts": {
+    "demand": 12.3,
+    "growth": 26.1,
+    "commission": 10.5,
+    "competition": 3.0,
+    "content": 10.0,
+    "season": 7.8
+   },
+   "growth_pct": 77,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    5.4,
+    5.0,
+    1.8,
+    6.1,
+    5.2,
+    4.6,
+    2.6,
+    7.5,
+    4.6,
+    1.2,
+    8.3,
+    8.3
+   ],
+   "related": [
+    "harga lampu led strip per meter",
+    "cara pasang lampu led strip",
+    "jenis lampu led strip"
+   ],
+   "commission": 7,
+   "competition": "high",
+   "content": 5,
+   "why": [
+    "Searches up 77% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 13 days"
+   ],
+   "rank": 5
+  },
+  {
+   "keyword": "teko listrik",
+   "category": "Kitchen appliances",
+   "score": 69,
+   "parts": {
+    "demand": 9.7,
+    "growth": 27.1,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 7.8
+   },
+   "growth_pct": 86,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    1.6,
+    1.0,
+    2.4,
+    1.2,
+    2.8,
+    2.4,
+    0.0,
+    1.2,
+    2.8,
+    0.0,
+    5.6,
+    5.2
+   ],
+   "related": [
+    "teko listrik mini",
+    "teko listrik watt kecil"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 86% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 13 days"
+   ],
+   "rank": 6
+  },
+  {
+   "keyword": "pressure cooker",
+   "category": "Kitchen appliances",
+   "score": 68,
+   "parts": {
+    "demand": 7.1,
+    "growth": 30.0,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 7.8
+   },
+   "growth_pct": 219,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    14.5,
+    14.9,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.2,
+    2.0,
+    3.4
+   ],
+   "related": [
+    "portable pressure cooker",
+    "pressure cooker adalah",
+    "pressure cooker deals"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 219% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 13 days"
+   ],
+   "rank": 7
+  },
+  {
+   "keyword": "vas bunga",
+   "category": "Home decor & tools",
+   "score": 67,
+   "parts": {
+    "demand": 14.8,
+    "growth": 17.4,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 7.8
+   },
+   "growth_pct": 13,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    17.9,
+    12.7,
+    15.5,
+    13.7,
+    14.5,
+    14.7,
+    12.3,
+    10.5,
+    9.7,
+    11.3,
+    11.5,
+    12.3
+   ],
+   "related": [
+    "chord setangkai bunga mawar darimu di dalam vas di samping buku",
+    "gambar vas bunga kartun",
+    "vas bunga lomba sihir"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Harbolnas 12.12 in 13 days"
+   ],
+   "rank": 8
+  }
+ ]
+}
