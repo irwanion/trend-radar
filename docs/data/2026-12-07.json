@@ -1,0 +1,356 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T08:49:59Z",
+ "demo": false,
+ "items": [
+  {
+   "keyword": "pohon natal",
+   "category": "Home decor & tools",
+   "score": 86,
+   "parts": {
+    "demand": 19.4,
+    "growth": 27.1,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.2
+   },
+   "growth_pct": 107,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    0.0,
+    3.9,
+    4.1,
+    2.5,
+    7.4,
+    10.3,
+    13.6,
+    22.9,
+    28.9,
+    38.7,
+    53.8,
+    83.7
+   ],
+   "related": [
+    "menghias pohon natal",
+    "ide pohon natal",
+    "model pohon natal"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 107% vs the previous 3 weeks",
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 5 days"
+   ],
+   "rank": 1
+  },
+  {
+   "keyword": "slow cooker",
+   "category": "Kitchen appliances",
+   "score": 79,
+   "parts": {
+    "demand": 9.0,
+    "growth": 29.0,
+    "commission": 9.0,
+    "competition": 15.0,
+    "content": 8.0,
+    "season": 9.2
+   },
+   "growth_pct": 213,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    29.5,
+    10.9,
+    1.4,
+    1.2,
+    1.6,
+    2.5,
+    0.0,
+    2.9,
+    0.0,
+    0.0,
+    4.5,
+    4.7
+   ],
+   "related": [
+    "fungsi slow cooker",
+    "emily slow cooker",
+    "slow cooker terbaik"
+   ],
+   "commission": 6,
+   "competition": "low",
+   "content": 4,
+   "why": [
+    "Searches up 213% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "Harbolnas 12.12 in 5 days"
+   ],
+   "rank": 2
+  },
+  {
+   "keyword": "cetakan kue",
+   "category": "Kitchen appliances",
+   "score": 79,
+   "parts": {
+    "demand": 10.3,
+    "growth": 28.1,
+    "commission": 13.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.2
+   },
+   "growth_pct": 118,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    3.1,
+    2.5,
+    0.0,
+    5.6,
+    1.4,
+    2.5,
+    3.1,
+    2.1,
+    0.0,
+    2.7,
+    7.2,
+    7.2
+   ],
+   "related": [
+    "cetakan kue sagu",
+    "cetakan kue talam kecil",
+    "cetakan kue akar kelapa"
+   ],
+   "commission": 9,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 118% vs the previous 3 weeks",
+    "Good commission (~9%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 5 days"
+   ],
+   "rank": 3
+  },
+  {
+   "keyword": "waffle maker",
+   "category": "Kitchen appliances",
+   "score": 77,
+   "parts": {
+    "demand": 5.8,
+    "growth": 26.1,
+    "commission": 10.5,
+    "competition": 15.0,
+    "content": 10.0,
+    "season": 9.2
+   },
+   "growth_pct": 71,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    31.1,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.4,
+    0.0,
+    2.7,
+    2.3
+   ],
+   "related": [
+    "waffle maker near me",
+    "waffle maker for sale",
+    "cheap waffle maker"
+   ],
+   "commission": 7,
+   "competition": "low",
+   "content": 5,
+   "why": [
+    "Searches up 71% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 5 days"
+   ],
+   "rank": 4
+  },
+  {
+   "keyword": "vas bunga",
+   "category": "Home decor & tools",
+   "score": 74,
+   "parts": {
+    "demand": 15.5,
+    "growth": 22.3,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 9.2
+   },
+   "growth_pct": 41,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    11.8,
+    12.6,
+    13.2,
+    13.2,
+    15.3,
+    8.7,
+    10.5,
+    8.9,
+    12.2,
+    14.0,
+    12.2,
+    18.1
+   ],
+   "related": [
+    "chord setangkai bunga mawar darimu di dalam vas di samping buku",
+    "vas bunga bahasa arabnya",
+    "bahasa inggris vas bunga"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Searches up 41% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 5 days"
+   ],
+   "rank": 5
+  },
+  {
+   "keyword": "wallpaper dinding",
+   "category": "Home decor & tools",
+   "score": 72,
+   "parts": {
+    "demand": 12.9,
+    "growth": 19.4,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.2
+   },
+   "growth_pct": 17,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    4.3,
+    3.3,
+    11.1,
+    6.2,
+    8.0,
+    7.4,
+    9.7,
+    10.1,
+    5.6,
+    11.7,
+    9.5,
+    10.5
+   ],
+   "related": [
+    "toko wallpaper dinding terdekat dari lokasi saya",
+    "lem wallpaper dinding tembok",
+    "harga wallpaper dinding 1 roll"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 5 days"
+   ],
+   "rank": 6
+  },
+  {
+   "keyword": "teko listrik",
+   "category": "Kitchen appliances",
+   "score": 69,
+   "parts": {
+    "demand": 9.7,
+    "growth": 25.2,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 9.2
+   },
+   "growth_pct": 62,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    0.0,
+    1.2,
+    1.4,
+    1.0,
+    1.2,
+    0.0,
+    0.0,
+    0.0,
+    1.6,
+    2.9,
+    5.2,
+    5.2
+   ],
+   "related": [],
+   "commission": 7,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 62% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 5 days"
+   ],
+   "rank": 7
+  },
+  {
+   "keyword": "lampu led strip",
+   "category": "Home decor & tools",
+   "score": 68,
+   "parts": {
+    "demand": 12.3,
+    "growth": 23.2,
+    "commission": 10.5,
+    "competition": 3.0,
+    "content": 10.0,
+    "season": 9.2
+   },
+   "growth_pct": 42,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    2.9,
+    6.0,
+    6.2,
+    5.4,
+    4.7,
+    5.4,
+    4.7,
+    2.9,
+    3.5,
+    5.6,
+    8.5,
+    8.4
+   ],
+   "related": [
+    "toko lampu led strip terdekat",
+    "jual lampu led strip terdekat",
+    "cara menyambung lampu led strip selang"
+   ],
+   "commission": 7,
+   "competition": "high",
+   "content": 5,
+   "why": [
+    "Searches up 42% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 5 days"
+   ],
+   "rank": 8
+  }
+ ]
+}
