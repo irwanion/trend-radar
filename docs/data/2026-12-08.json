@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T11:13:15Z",
+ "demo": false,
+ "items": [
+  {
+   "keyword": "pohon natal",
+   "category": "Home decor & tools",
+   "score": 88,
+   "parts": {
+    "demand": 19.4,
+    "growth": 29.0,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.3
+   },
+   "growth_pct": 97,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    0.0,
+    2.6,
+    3.0,
+    5.0,
+    6.4,
+    10.3,
+    15.7,
+    23.7,
+    29.8,
+    41.9,
+    58.0,
+    84.9
+   ],
+   "related": [],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 97% vs the previous 3 weeks",
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 4 days"
+   ],
+   "rank": 1
+  },
+  {
+   "keyword": "slow cooker",
+   "category": "Kitchen appliances",
+   "score": 77,
+   "parts": {
+    "demand": 9.0,
+    "growth": 27.1,
+    "commission": 9.0,
+    "competition": 15.0,
+    "content": 8.0,
+    "season": 9.3
+   },
+   "growth_pct": 85,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    22.9,
+    1.4,
+    0.0,
+    1.4,
+    2.8,
+    0.0,
+    0.0,
+    1.4,
+    3.2,
+    0.0,
+    4.6,
+    4.8
+   ],
+   "related": [],
+   "commission": 6,
+   "competition": "low",
+   "content": 4,
+   "why": [
+    "Searches up 85% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "Harbolnas 12.12 in 4 days"
+   ],
+   "rank": 2
+  },
+  {
+   "keyword": "waffle maker",
+   "category": "Kitchen appliances",
+   "score": 77,
+   "parts": {
+    "demand": 6.5,
+    "growth": 26.1,
+    "commission": 10.5,
+    "competition": 15.0,
+    "content": 10.0,
+    "season": 9.3
+   },
+   "growth_pct": 80,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    10.9,
+    0.0,
+    1.4,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.0,
+    1.8
+   ],
+   "related": [],
+   "commission": 7,
+   "competition": "low",
+   "content": 5,
+   "why": [
+    "Searches up 80% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 4 days"
+   ],
+   "rank": 3
+  },
+  {
+   "keyword": "cetakan kue",
+   "category": "Kitchen appliances",
+   "score": 76,
+   "parts": {
+    "demand": 10.3,
+    "growth": 24.2,
+    "commission": 13.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.3
+   },
+   "growth_pct": 61,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    0.0,
+    3.2,
+    1.4,
+    5.2,
+    3.8,
+    4.0,
+    5.4,
+    3.8,
+    2.8,
+    3.6,
+    7.0,
+    7.2
+   ],
+   "related": [
+    "toko cetakan kue terdekat",
+    "cetakan kue akar",
+    "cetakan kue talam kecil"
+   ],
+   "commission": 9,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 61% vs the previous 3 weeks",
+    "Good commission (~9%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 4 days"
+   ],
+   "rank": 4
+  },
+  {
+   "keyword": "vas bunga",
+   "category": "Home decor & tools",
+   "score": 72,
+   "parts": {
+    "demand": 15.5,
+    "growth": 20.3,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 9.3
+   },
+   "growth_pct": 37,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    9.9,
+    15.1,
+    14.5,
+    17.1,
+    16.3,
+    11.9,
+    9.7,
+    10.7,
+    13.3,
+    13.3,
+    12.7,
+    17.9
+   ],
+   "related": [],
+   "commission": 7,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Searches up 37% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 4 days"
+   ],
+   "rank": 5
+  },
+  {
+   "keyword": "mesin kopi",
+   "category": "Kitchen appliances",
+   "score": 71,
+   "parts": {
+    "demand": 18.1,
+    "growth": 16.5,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.3
+   },
+   "growth_pct": 1,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    23.9,
+    39.6,
+    37.6,
+    40.7,
+    41.3,
+    39.0,
+    37.4,
+    37.8,
+    41.3,
+    39.2,
+    37.6,
+    39.8
+   ],
+   "related": [],
+   "commission": 6,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 4 days"
+   ],
+   "rank": 6
+  },
+  {
+   "keyword": "pressure cooker",
+   "category": "Kitchen appliances",
+   "score": 70,
+   "parts": {
+    "demand": 7.7,
+    "growth": 30.0,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 9.3
+   },
+   "growth_pct": 137,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    12.9,
+    0.0,
+    1.6,
+    0.0,
+    1.2,
+    1.6,
+    0.0,
+    1.4,
+    0.0,
+    0.0,
+    3.8,
+    3.0
+   ],
+   "related": [],
+   "commission": 6,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 137% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 4 days"
+   ],
+   "rank": 7
+  },
+  {
+   "keyword": "lampu led strip",
+   "category": "Home decor & tools",
+   "score": 67,
+   "parts": {
+    "demand": 12.3,
+    "growth": 22.3,
+    "commission": 10.5,
+    "competition": 3.0,
+    "content": 10.0,
+    "season": 9.3
+   },
+   "growth_pct": 47,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    4.8,
+    2.8,
+    6.4,
+    5.0,
+    7.6,
+    4.0,
+    5.6,
+    6.0,
+    3.8,
+    4.4,
+    9.1,
+    8.5
+   ],
+   "related": [
+    "cara menyambung lampu led strip selang",
+    "sambungan lampu led strip",
+    "cara pasang lampu led strip"
+   ],
+   "commission": 7,
+   "competition": "high",
+   "content": 5,
+   "why": [
+    "Searches up 47% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 4 days"
+   ],
+   "rank": 8
+  }
+ ]
+}
