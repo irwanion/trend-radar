@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T14:48:10Z",
+ "demo": false,
+ "items": [
+  {
+   "keyword": "pohon natal",
+   "category": "Home decor & tools",
+   "score": 86,
+   "parts": {
+    "demand": 19.4,
+    "growth": 27.1,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.7
+   },
+   "growth_pct": 85,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    1.0,
+    2.5,
+    4.1,
+    9.9,
+    8.4,
+    12.8,
+    17.3,
+    27.2,
+    28.2,
+    44.7,
+    66.0,
+    85.5
+   ],
+   "related": [
+    "pohon natal putih",
+    "jual pohon natal",
+    "cara membuat pohon natal"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 85% vs the previous 3 weeks",
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 2 days"
+   ],
+   "rank": 1
+  },
+  {
+   "keyword": "slow cooker",
+   "category": "Kitchen appliances",
+   "score": 80,
+   "parts": {
+    "demand": 9.0,
+    "growth": 29.0,
+    "commission": 9.0,
+    "competition": 15.0,
+    "content": 8.0,
+    "season": 9.7
+   },
+   "growth_pct": 113,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    10.7,
+    4.9,
+    0.0,
+    1.2,
+    3.9,
+    0.0,
+    4.5,
+    2.1,
+    0.0,
+    1.2,
+    4.9,
+    4.3
+   ],
+   "related": [
+    "slow cooker adalah",
+    "harga slow cooker",
+    "takahi slow cooker"
+   ],
+   "commission": 6,
+   "competition": "low",
+   "content": 4,
+   "why": [
+    "Searches up 113% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "Harbolnas 12.12 in 2 days"
+   ],
+   "rank": 2
+  },
+  {
+   "keyword": "cetakan kue",
+   "category": "Kitchen appliances",
+   "score": 77,
+   "parts": {
+    "demand": 10.3,
+    "growth": 25.2,
+    "commission": 13.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.7
+   },
+   "growth_pct": 32,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    2.1,
+    0.0,
+    2.3,
+    5.8,
+    3.7,
+    2.3,
+    4.1,
+    4.9,
+    4.9,
+    4.1,
+    7.0,
+    7.0
+   ],
+   "related": [
+    "cetakan kue talam kecil",
+    "cetakan kue akar",
+    "cetakan kue bawang"
+   ],
+   "commission": 9,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 32% vs the previous 3 weeks",
+    "Good commission (~9%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 2 days"
+   ],
+   "rank": 3
+  },
+  {
+   "keyword": "mesin kopi",
+   "category": "Kitchen appliances",
+   "score": 75,
+   "parts": {
+    "demand": 18.1,
+    "growth": 20.3,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.7
+   },
+   "growth_pct": 12,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    23.5,
+    39.6,
+    36.9,
+    40.4,
+    38.5,
+    41.0,
+    35.4,
+    38.3,
+    38.5,
+    38.5,
+    36.5,
+    42.3
+   ],
+   "related": [
+    "mesin roasting kopi 5 kg",
+    "mesin kopi smeg",
+    "mesin kopi lamarzocco"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 2 days"
+   ],
+   "rank": 4
+  },
+  {
+   "keyword": "vas bunga",
+   "category": "Home decor & tools",
+   "score": 74,
+   "parts": {
+    "demand": 15.5,
+    "growth": 22.3,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 9.7
+   },
+   "growth_pct": 20,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    8.0,
+    15.0,
+    14.2,
+    15.3,
+    14.0,
+    12.8,
+    10.3,
+    8.7,
+    12.2,
+    14.0,
+    15.0,
+    16.5
+   ],
+   "related": [
+    "chord setangkai bunga mawar darimu di dalam vas di samping buku",
+    "bahasa inggris vas bunga",
+    "vas bunga lomba sihir"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Harbolnas 12.12 in 2 days"
+   ],
+   "rank": 5
+  },
+  {
+   "keyword": "juicer",
+   "category": "Kitchen appliances",
+   "score": 71,
+   "parts": {
+    "demand": 11.6,
+    "growth": 24.2,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 9.7
+   },
+   "growth_pct": 29,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    2.1,
+    7.8,
+    6.8,
+    9.3,
+    1.4,
+    3.1,
+    3.9,
+    8.9,
+    1.4,
+    8.0,
+    8.4,
+    7.6
+   ],
+   "related": [
+    "juicer deals",
+    "juicer comparison",
+    "smeg juicer"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Searches up 29% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 2 days"
+   ],
+   "rank": 6
+  },
+  {
+   "keyword": "jam dinding",
+   "category": "Home decor & tools",
+   "score": 70,
+   "parts": {
+    "demand": 17.4,
+    "growth": 19.4,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 9.7
+   },
+   "growth_pct": 5,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    24.7,
+    40.4,
+    33.0,
+    35.7,
+    38.3,
+    33.0,
+    35.5,
+    35.4,
+    33.4,
+    35.9,
+    36.7,
+    37.1
+   ],
+   "related": [
+    "harga jam dinding murah",
+    "jam dinding dari kardus",
+    "baterai jam dinding a berapa"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Harbolnas 12.12 in 2 days"
+   ],
+   "rank": 7
+  },
+  {
+   "keyword": "teko listrik",
+   "category": "Kitchen appliances",
+   "score": 70,
+   "parts": {
+    "demand": 9.7,
+    "growth": 26.1,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 9.7
+   },
+   "growth_pct": 77,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    1.4,
+    1.6,
+    2.9,
+    1.4,
+    1.6,
+    1.4,
+    0.0,
+    1.6,
+    3.3,
+    0.0,
+    5.2,
+    5.1
+   ],
+   "related": [],
+   "commission": 7,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 77% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 2 days"
+   ],
+   "rank": 8
+  }
+ ]
+}
