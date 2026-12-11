@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T15:38:34Z",
+ "demo": false,
+ "items": [
+  {
+   "keyword": "pohon natal",
+   "category": "Home decor & tools",
+   "score": 84,
+   "parts": {
+    "demand": 19.4,
+    "growth": 24.2,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.8
+   },
+   "growth_pct": 70,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    1.4,
+    2.6,
+    5.2,
+    7.7,
+    8.1,
+    12.7,
+    17.7,
+    29.6,
+    32.1,
+    47.0,
+    71.2,
+    85.3
+   ],
+   "related": [
+    "pohon natal salju",
+    "pohon natal diy",
+    "menghias pohon natal"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 70% vs the previous 3 weeks",
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 1 days"
+   ],
+   "rank": 1
+  },
+  {
+   "keyword": "slow cooker",
+   "category": "Kitchen appliances",
+   "score": 78,
+   "parts": {
+    "demand": 9.0,
+    "growth": 27.1,
+    "commission": 9.0,
+    "competition": 15.0,
+    "content": 8.0,
+    "season": 9.8
+   },
+   "growth_pct": 113,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    10.9,
+    3.6,
+    0.0,
+    2.8,
+    4.2,
+    0.0,
+    1.0,
+    5.6,
+    1.4,
+    0.0,
+    4.8,
+    4.4
+   ],
+   "related": [
+    "slow cooker adalah",
+    "slow cooker terbaik",
+    "harga slow cooker"
+   ],
+   "commission": 6,
+   "competition": "low",
+   "content": 4,
+   "why": [
+    "Searches up 113% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "Harbolnas 12.12 in 1 days"
+   ],
+   "rank": 2
+  },
+  {
+   "keyword": "wallpaper dinding",
+   "category": "Home decor & tools",
+   "score": 75,
+   "parts": {
+    "demand": 12.9,
+    "growth": 22.3,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.8
+   },
+   "growth_pct": 17,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    4.6,
+    7.5,
+    9.7,
+    8.7,
+    12.3,
+    8.7,
+    8.7,
+    8.5,
+    7.7,
+    7.3,
+    9.9,
+    9.7
+   ],
+   "related": [
+    "harga wallpaper dinding 1 roll",
+    "penjual wallpaper dinding terdekat",
+    "katalog wallpaper dinding"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 1 days"
+   ],
+   "rank": 3
+  },
+  {
+   "keyword": "mesin kopi",
+   "category": "Kitchen appliances",
+   "score": 75,
+   "parts": {
+    "demand": 18.1,
+    "growth": 19.4,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.8
+   },
+   "growth_pct": 13,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    24.0,
+    41.9,
+    37.5,
+    40.3,
+    39.1,
+    42.1,
+    34.5,
+    38.1,
+    39.3,
+    39.7,
+    36.5,
+    43.5
+   ],
+   "related": [
+    "mesin roasting kopi 5 kg",
+    "mesin kopi lamarzocco"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 1 days"
+   ],
+   "rank": 4
+  },
+  {
+   "keyword": "cetakan kue",
+   "category": "Kitchen appliances",
+   "score": 75,
+   "parts": {
+    "demand": 10.3,
+    "growth": 23.2,
+    "commission": 13.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.8
+   },
+   "growth_pct": 40,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    2.8,
+    3.8,
+    3.0,
+    1.6,
+    2.2,
+    2.4,
+    2.4,
+    2.8,
+    1.8,
+    6.5,
+    6.9,
+    7.1
+   ],
+   "related": [
+    "cetakan kue talam kecil",
+    "cetakan kue sagu",
+    "cetakan kue kastengel"
+   ],
+   "commission": 9,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 40% vs the previous 3 weeks",
+    "Good commission (~9%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 1 days"
+   ],
+   "rank": 5
+  },
+  {
+   "keyword": "mixer kue",
+   "category": "Kitchen appliances",
+   "score": 71,
+   "parts": {
+    "demand": 5.8,
+    "growth": 26.1,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.8
+   },
+   "growth_pct": 91,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.1,
+    1.1,
+    0.0,
+    0.0,
+    1.4,
+    2.5,
+    2.5
+   ],
+   "related": [],
+   "commission": 7,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 91% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 1 days"
+   ],
+   "rank": 6
+  },
+  {
+   "keyword": "solder listrik",
+   "category": "Home decor & tools",
+   "score": 70,
+   "parts": {
+    "demand": 7.7,
+    "growth": 29.0,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 9.8
+   },
+   "growth_pct": 168,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.6,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.8,
+    3.4
+   ],
+   "related": [
+    "gambar solder listrik",
+    "fungsi solder listrik"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 168% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 1 days"
+   ],
+   "rank": 7
+  },
+  {
+   "keyword": "vas bunga",
+   "category": "Home decor & tools",
+   "score": 69,
+   "parts": {
+    "demand": 15.5,
+    "growth": 17.4,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 9.8
+   },
+   "growth_pct": 9,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    8.5,
+    15.7,
+    13.7,
+    17.1,
+    15.7,
+    13.3,
+    8.5,
+    10.3,
+    13.5,
+    12.7,
+    16.5,
+    15.5
+   ],
+   "related": [
+    "chord setangkai bunga mawar darimu di dalam vas di samping buku",
+    "vas bunga bahasa arabnya",
+    "vas bunga berapa dimensi"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Harbolnas 12.12 in 1 days"
+   ],
+   "rank": 8
+  }
+ ]
+}
