@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T15:02:13Z",
+ "demo": false,
+ "items": [
+  {
+   "keyword": "pohon natal",
+   "category": "Home decor & tools",
+   "score": 85,
+   "parts": {
+    "demand": 19.4,
+    "growth": 25.2,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 10.0
+   },
+   "growth_pct": 66,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    1.4,
+    4.3,
+    3.1,
+    5.9,
+    6.7,
+    11.4,
+    19.4,
+    28.8,
+    32.4,
+    47.3,
+    73.6,
+    84.9
+   ],
+   "related": [
+    "warna pohon natal",
+    "pohon natal kecil",
+    "jual pohon natal"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 66% vs the previous 3 weeks",
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 0 days"
+   ],
+   "rank": 1
+  },
+  {
+   "keyword": "slow cooker",
+   "category": "Kitchen appliances",
+   "score": 77,
+   "parts": {
+    "demand": 9.0,
+    "growth": 26.1,
+    "commission": 9.0,
+    "competition": 15.0,
+    "content": 8.0,
+    "season": 10.0
+   },
+   "growth_pct": 100,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    9.8,
+    1.2,
+    1.4,
+    1.8,
+    4.1,
+    0.0,
+    2.4,
+    1.4,
+    1.6,
+    0.0,
+    4.9,
+    4.3
+   ],
+   "related": [
+    "slow cooker terbaik",
+    "slow cooker takahi",
+    "harga slow cooker"
+   ],
+   "commission": 6,
+   "competition": "low",
+   "content": 4,
+   "why": [
+    "Searches up 100% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "Harbolnas 12.12 in 0 days"
+   ],
+   "rank": 2
+  },
+  {
+   "keyword": "cetakan kue",
+   "category": "Kitchen appliances",
+   "score": 75,
+   "parts": {
+    "demand": 10.3,
+    "growth": 23.2,
+    "commission": 13.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 10.0
+   },
+   "growth_pct": 38,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    1.8,
+    1.4,
+    5.1,
+    1.6,
+    2.6,
+    7.3,
+    5.1,
+    0.0,
+    4.1,
+    4.1,
+    7.1,
+    7.1
+   ],
+   "related": [
+    "cetakan kue sagu",
+    "cetakan kue akar",
+    "cetakan kue kastengel"
+   ],
+   "commission": 9,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 38% vs the previous 3 weeks",
+    "Good commission (~9%, your estimate)",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 0 days"
+   ],
+   "rank": 3
+  },
+  {
+   "keyword": "mesin kopi",
+   "category": "Kitchen appliances",
+   "score": 74,
+   "parts": {
+    "demand": 18.1,
+    "growth": 18.4,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 10.0
+   },
+   "growth_pct": 6,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    27.5,
+    40.0,
+    38.6,
+    40.0,
+    39.8,
+    39.8,
+    34.9,
+    38.4,
+    40.4,
+    38.8,
+    37.7,
+    41.2
+   ],
+   "related": [
+    "jika toko alfamart memiliki mesin kopi dengan model faema",
+    "mesin roasting kopi 5 kg",
+    "mesin kopi murah"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 0 days"
+   ],
+   "rank": 4
+  },
+  {
+   "keyword": "vas bunga",
+   "category": "Home decor & tools",
+   "score": 73,
+   "parts": {
+    "demand": 16.1,
+    "growth": 20.3,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 10.0
+   },
+   "growth_pct": 17,
+   "rising": false,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    8.4,
+    15.1,
+    12.0,
+    15.5,
+    12.0,
+    11.0,
+    10.8,
+    7.5,
+    11.0,
+    10.2,
+    17.5,
+    15.1
+   ],
+   "related": [
+    "vas bunga berapa dimensi",
+    "chord setangkai bunga mawar darimu di dalam vas di samping buku",
+    "vas bunga lomba sihir"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Harbolnas 12.12 in 0 days"
+   ],
+   "rank": 5
+  },
+  {
+   "keyword": "teko listrik",
+   "category": "Kitchen appliances",
+   "score": 72,
+   "parts": {
+    "demand": 9.7,
+    "growth": 28.1,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 10.0
+   },
+   "growth_pct": 115,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    2.7,
+    1.2,
+    1.2,
+    1.6,
+    0.0,
+    1.2,
+    1.2,
+    1.6,
+    2.7,
+    0.0,
+    4.9,
+    5.5
+   ],
+   "related": [
+    "teko listrik plastik"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 115% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 0 days"
+   ],
+   "rank": 6
+  },
+  {
+   "keyword": "lampu led strip",
+   "category": "Home decor & tools",
+   "score": 70,
+   "parts": {
+    "demand": 12.3,
+    "growth": 24.2,
+    "commission": 10.5,
+    "competition": 3.0,
+    "content": 10.0,
+    "season": 10.0
+   },
+   "growth_pct": 47,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    1.4,
+    5.9,
+    4.9,
+    6.1,
+    4.1,
+    4.9,
+    5.5,
+    0.0,
+    5.7,
+    2.7,
+    8.4,
+    8.2
+   ],
+   "related": [
+    "toko lampu led strip terdekat",
+    "lampu led strip philips",
+    "lampu led strip outdoor"
+   ],
+   "commission": 7,
+   "competition": "high",
+   "content": 5,
+   "why": [
+    "Searches up 47% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "Harbolnas 12.12 in 0 days"
+   ],
+   "rank": 7
+  },
+  {
+   "keyword": "pressure cooker",
+   "category": "Kitchen appliances",
+   "score": 70,
+   "parts": {
+    "demand": 7.1,
+    "growth": 30.0,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 10.0
+   },
+   "growth_pct": 147,
+   "rising": true,
+   "upcoming": "Harbolnas 12.12",
+   "spark": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.4,
+    1.2,
+    0.0,
+    0.0,
+    3.3,
+    2.7
+   ],
+   "related": [
+    "cheap pressure cooker",
+    "portable pressure cooker",
+    "pressure cooker deals"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 147% vs the previous 3 weeks",
+    "Harbolnas 12.12 in 0 days"
+   ],
+   "rank": 8
+  }
+ ]
+}
