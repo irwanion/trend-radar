@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T06:06:49Z",
+ "demo": false,
+ "items": [
+  {
+   "keyword": "cetakan kue",
+   "category": "Kitchen appliances",
+   "score": 81,
+   "parts": {
+    "demand": 11.6,
+    "growth": 28.1,
+    "commission": 13.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.3
+   },
+   "growth_pct": 88,
+   "rising": true,
+   "upcoming": "Christmas",
+   "spark": [
+    4.1,
+    4.9,
+    1.4,
+    1.2,
+    2.6,
+    1.4,
+    4.5,
+    2.8,
+    3.1,
+    2.9,
+    8.1,
+    8.8
+   ],
+   "related": [
+    "cetakan kue sagu",
+    "cetakan kue nastar",
+    "cetakan kue akar"
+   ],
+   "commission": 9,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 88% vs the previous 3 weeks",
+    "Good commission (~9%, your estimate)",
+    "Very easy to show in a short video",
+    "Christmas in 4 days"
+   ],
+   "rank": 1
+  },
+  {
+   "keyword": "pohon natal",
+   "category": "Home decor & tools",
+   "score": 80,
+   "parts": {
+    "demand": 19.4,
+    "growth": 21.3,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.3
+   },
+   "growth_pct": 7,
+   "rising": false,
+   "upcoming": "Christmas",
+   "spark": [
+    2.2,
+    5.1,
+    9.2,
+    11.0,
+    14.7,
+    23.6,
+    29.5,
+    37.9,
+    54.5,
+    82.4,
+    86.5,
+    79.6
+   ],
+   "related": [
+    "jual pohon natal",
+    "bintang pohon natal",
+    "dekor pohon natal"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Christmas in 4 days"
+   ],
+   "rank": 2
+  },
+  {
+   "keyword": "slow cooker",
+   "category": "Kitchen appliances",
+   "score": 78,
+   "parts": {
+    "demand": 9.0,
+    "growth": 29.0,
+    "commission": 9.0,
+    "competition": 15.0,
+    "content": 8.0,
+    "season": 8.2
+   },
+   "growth_pct": 125,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    2.4,
+    1.2,
+    2.9,
+    2.4,
+    1.2,
+    3.3,
+    1.2,
+    4.9,
+    0.0,
+    1.2,
+    4.3,
+    4.1
+   ],
+   "related": [
+    "takahi slow cooker",
+    "slow cooker mpasi",
+    "harga slow cooker"
+   ],
+   "commission": 6,
+   "competition": "low",
+   "content": 4,
+   "why": [
+    "Searches up 125% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "New Year in 11 days"
+   ],
+   "rank": 3
+  },
+  {
+   "keyword": "wallpaper dinding",
+   "category": "Home decor & tools",
+   "score": 76,
+   "parts": {
+    "demand": 12.9,
+    "growth": 23.2,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.3
+   },
+   "growth_pct": 10,
+   "rising": false,
+   "upcoming": "Christmas",
+   "spark": [
+    8.9,
+    7.3,
+    7.5,
+    8.9,
+    11.2,
+    7.1,
+    6.3,
+    9.6,
+    8.1,
+    10.2,
+    9.6,
+    10.2
+   ],
+   "related": [
+    "cara melepas wallpaper dinding",
+    "toko wallpaper dinding terdekat dari lokasi saya sekarang",
+    "lem untuk wallpaper dinding"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Christmas in 4 days"
+   ],
+   "rank": 4
+  },
+  {
+   "keyword": "kompor portable",
+   "category": "Kitchen appliances",
+   "score": 71,
+   "parts": {
+    "demand": 15.5,
+    "growth": 24.2,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 8.2
+   },
+   "growth_pct": 28,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    8.8,
+    9.8,
+    10.8,
+    9.2,
+    13.4,
+    11.6,
+    11.4,
+    12.8,
+    13.6,
+    7.5,
+    13.0,
+    14.5
+   ],
+   "related": [
+    "merk kompor portable yang bagus dan awet",
+    "kompor gunung portable",
+    "sewa kompor portable terdekat"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 28% vs the previous 3 weeks",
+    "New Year in 11 days"
+   ],
+   "rank": 5
+  },
+  {
+   "keyword": "lampu led strip",
+   "category": "Home decor & tools",
+   "score": 70,
+   "parts": {
+    "demand": 12.3,
+    "growth": 25.2,
+    "commission": 10.5,
+    "competition": 3.0,
+    "content": 10.0,
+    "season": 9.3
+   },
+   "growth_pct": 34,
+   "rising": true,
+   "upcoming": "Christmas",
+   "spark": [
+    6.3,
+    2.6,
+    9.6,
+    6.1,
+    5.1,
+    2.4,
+    2.4,
+    4.5,
+    4.7,
+    5.3,
+    8.9,
+    8.5
+   ],
+   "related": [
+    "jual lampu led strip terdekat",
+    "lampu led strip philips",
+    "cara pasang lampu led strip"
+   ],
+   "commission": 7,
+   "competition": "high",
+   "content": 5,
+   "why": [
+    "Searches up 34% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "Christmas in 4 days"
+   ],
+   "rank": 6
+  },
+  {
+   "keyword": "oven listrik",
+   "category": "Kitchen appliances",
+   "score": 70,
+   "parts": {
+    "demand": 14.8,
+    "growth": 22.3,
+    "commission": 7.5,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 9.3
+   },
+   "growth_pct": 8,
+   "rising": false,
+   "upcoming": "Christmas",
+   "spark": [
+    10.6,
+    11.2,
+    13.0,
+    13.2,
+    11.4,
+    7.5,
+    12.2,
+    11.0,
+    12.0,
+    13.0,
+    13.4,
+    13.8
+   ],
+   "related": [
+    "harga oven listrik watt kecil",
+    "merk oven listrik yang bagus dan hemat listrik",
+    "cek harga oven listrik"
+   ],
+   "commission": 5,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Christmas in 4 days"
+   ],
+   "rank": 7
+  },
+  {
+   "keyword": "teko listrik",
+   "category": "Kitchen appliances",
+   "score": 70,
+   "parts": {
+    "demand": 9.7,
+    "growth": 27.1,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 8.2
+   },
+   "growth_pct": 64,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    0.0,
+    1.2,
+    0.0,
+    1.2,
+    3.1,
+    1.2,
+    0.0,
+    1.4,
+    1.6,
+    1.6,
+    5.5,
+    4.7
+   ],
+   "related": [
+    "teko listrik mini"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 64% vs the previous 3 weeks",
+    "New Year in 11 days"
+   ],
+   "rank": 8
+  }
+ ]
+}
