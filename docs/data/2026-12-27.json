@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "generated_at": "2026-12-20T05:32:15Z",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T06:21:55Z",
  "demo": false,
  "items": [
   {
@@ -15,35 +15,36 @@
     "content": 10.0,
     "season": 9.2
    },
-   "growth_pct": 15,
-   "rising": false,
-   "upcoming": "Christmas",
+   "growth_pct": 57,
+   "rising": true,
+   "upcoming": "New Year",
    "spark": [
-    5.8,
-    5.2,
-    7.4,
-    9.8,
-    10.8,
-    23.3,
-    30.5,
-    37.0,
-    49.4,
-    76.7,
-    82.9,
-    80.3
+    5.7,
+    5.4,
+    13.1,
+    13.1,
+    20.6,
+    29.8,
+    35.2,
+    48.3,
+    78.7,
+    79.0,
+    79.3,
+    124.3
    ],
    "related": [
     "jual pohon natal",
-    "pohon natal besar",
-    "bintang pohon natal"
+    "bintang pohon natal",
+    "menghias pohon natal"
    ],
    "commission": 8,
    "competition": "medium",
    "content": 5,
    "why": [
+    "Searches up 57% vs the previous 3 weeks",
     "Good commission (~8%, your estimate)",
     "Very easy to show in a short video",
-    "Christmas in 5 days"
+    "New Year in 5 days"
    ],
    "rank": 1
   },
@@ -52,212 +53,213 @@
    "category": "Kitchen appliances",
    "score": 81,
    "parts": {
-    "demand": 11.6,
-    "growth": 28.1,
+    "demand": 12.9,
+    "growth": 27.1,
     "commission": 13.5,
     "competition": 8.2,
     "content": 10.0,
     "season": 9.2
    },
-   "growth_pct": 105,
+   "growth_pct": 90,
    "rising": true,
-   "upcoming": "Christmas",
+   "upcoming": "New Year",
    "spark": [
-    2.4,
-    1.8,
-    1.2,
-    3.0,
-    3.4,
-    4.4,
-    1.2,
-    6.0,
+    2.1,
+    0.0,
+    5.7,
     4.2,
-    1.6,
-    7.4,
-    9.0
+    2.5,
+    4.6,
+    5.7,
+    6.7,
+    2.3,
+    2.7,
+    8.6,
+    8.6
    ],
    "related": [
     "cetakan kue sagu",
-    "cetakan kue nastar",
-    "toko cetakan kue terdekat"
+    "cetakan kue akar",
+    "cetakan kue kaktus"
    ],
    "commission": 9,
    "competition": "medium",
    "content": 5,
    "why": [
-    "Searches up 105% vs the previous 3 weeks",
+    "Searches up 90% vs the previous 3 weeks",
     "Good commission (~9%, your estimate)",
     "Very easy to show in a short video",
-    "Christmas in 5 days"
+    "New Year in 5 days"
    ],
    "rank": 2
   },
   {
    "keyword": "slow cooker",
    "category": "Kitchen appliances",
-   "score": 78,
+   "score": 79,
    "parts": {
-    "demand": 8.4,
-    "growth": 30.0,
+    "demand": 9.0,
+    "growth": 29.0,
     "commission": 9.0,
     "competition": 15.0,
     "content": 8.0,
-    "season": 8.0
+    "season": 9.2
    },
-   "growth_pct": 144,
+   "growth_pct": 97,
    "rising": true,
    "upcoming": "New Year",
    "spark": [
-    1.4,
-    2.4,
-    1.2,
-    1.8,
-    2.4,
-    2.4,
     0.0,
+    4.8,
+    7.1,
     0.0,
+    1.3,
     0.0,
-    1.4,
-    4.0,
+    1.7,
+    0.0,
+    1.1,
+    1.3,
+    4.2,
     4.4
    ],
    "related": [
     "takahi slow cooker",
-    "slow cooker baby safe",
-    "slow cooker maspion"
+    "harga slow cooker",
+    "slow cooker mpasi"
    ],
    "commission": 6,
    "competition": "low",
    "content": 4,
    "why": [
-    "Searches up 144% vs the previous 3 weeks",
+    "Searches up 97% vs the previous 3 weeks",
     "Low competition (your estimate)",
-    "New Year in 12 days"
+    "New Year in 5 days"
    ],
    "rank": 3
   },
   {
    "keyword": "kompor portable",
    "category": "Kitchen appliances",
-   "score": 72,
+   "score": 75,
    "parts": {
-    "demand": 14.8,
+    "demand": 16.1,
     "growth": 26.1,
     "commission": 9.0,
     "competition": 8.2,
     "content": 6.0,
-    "season": 8.0
+    "season": 9.2
    },
-   "growth_pct": 27,
+   "growth_pct": 78,
    "rising": true,
    "upcoming": "New Year",
    "spark": [
-    11.0,
-    9.0,
-    12.1,
+    10.9,
+    12.0,
     9.6,
-    12.1,
-    11.6,
+    11.5,
     9.4,
-    6.2,
-    13.1,
-    7.4,
-    12.7,
-    14.1
+    13.0,
+    9.2,
+    10.9,
+    8.8,
+    13.6,
+    14.0,
+    21.6
    ],
    "related": [
     "merk kompor portable terbaik",
-    "merk kompor portable yang bagus dan awet",
-    "sewa kompor portable terdekat"
+    "harga gas kompor portable di indomaret",
+    "penyewaan kompor portable terdekat"
    ],
    "commission": 6,
    "competition": "medium",
    "content": 3,
    "why": [
-    "Searches up 27% vs the previous 3 weeks",
-    "New Year in 12 days"
+    "Searches up 78% vs the previous 3 weeks",
+    "New Year in 5 days"
    ],
    "rank": 4
   },
   {
-   "keyword": "lampu led strip",
+   "keyword": "wallpaper dinding",
    "category": "Home decor & tools",
-   "score": 70,
+   "score": 74,
    "parts": {
-    "demand": 12.3,
-    "growth": 25.2,
-    "commission": 10.5,
-    "competition": 3.0,
+    "demand": 14.2,
+    "growth": 20.3,
+    "commission": 12.0,
+    "competition": 8.2,
     "content": 10.0,
     "season": 9.2
    },
-   "growth_pct": 16,
+   "growth_pct": 9,
    "rising": false,
-   "upcoming": "Christmas",
+   "upcoming": "New Year",
    "spark": [
-    6.8,
-    6.4,
-    7.4,
-    4.2,
-    5.8,
-    5.4,
-    5.2,
-    8.6,
+    10.3,
     8.8,
-    5.6,
-    8.4,
-    8.8
+    11.1,
+    6.3,
+    6.7,
+    8.8,
+    12.8,
+    9.9,
+    12.8,
+    9.4,
+    9.9,
+    11.7
    ],
    "related": [
-    "toko lampu led strip terdekat",
-    "cara memasang lampu led strip",
-    "lampu led strip outdoor"
+    "cara melepas wallpaper dinding",
+    "toko wallpaper dinding terdekat dari lokasi saya sekarang",
+    "tempat jual wallpaper dinding terdekat"
    ],
-   "commission": 7,
-   "competition": "high",
+   "commission": 8,
+   "competition": "medium",
    "content": 5,
    "why": [
+    "Good commission (~8%, your estimate)",
     "Very easy to show in a short video",
-    "Christmas in 5 days"
+    "New Year in 5 days"
    ],
    "rank": 5
   },
   {
    "keyword": "teko listrik",
    "category": "Kitchen appliances",
-   "score": 70,
+   "score": 74,
    "parts": {
     "demand": 9.7,
-    "growth": 27.1,
+    "growth": 30.0,
     "commission": 10.5,
     "competition": 8.2,
     "content": 6.0,
-    "season": 8.0
+    "season": 9.2
    },
-   "growth_pct": 92,
+   "growth_pct": 142,
    "rising": true,
    "upcoming": "New Year",
    "spark": [
+    2.7,
+    3.8,
     0.0,
-    1.8,
-    1.2,
     0.0,
-    2.4,
-    2.8,
-    1.8,
-    1.2,
-    2.4,
+    1.5,
+    3.6,
+    1.3,
+    2.9,
+    1.1,
     0.0,
-    5.4,
-    5.0
+    4.8,
+    4.8
    ],
    "related": [],
    "commission": 7,
    "competition": "medium",
    "content": 3,
    "why": [
-    "Searches up 92% vs the previous 3 weeks",
-    "New Year in 12 days"
+    "Searches up 142% vs the previous 3 weeks",
+    "New Year in 5 days"
    ],
    "rank": 6
   },
@@ -266,82 +268,84 @@
    "category": "Kitchen appliances",
    "score": 69,
    "parts": {
-    "demand": 15.5,
-    "growth": 20.3,
+    "demand": 14.8,
+    "growth": 21.3,
     "commission": 7.5,
     "competition": 8.2,
     "content": 8.0,
     "season": 9.2
    },
-   "growth_pct": 1,
+   "growth_pct": 25,
    "rising": false,
-   "upcoming": "Christmas",
+   "upcoming": "New Year",
    "spark": [
-    12.1,
-    10.4,
-    10.2,
-    10.4,
-    11.0,
-    7.0,
-    11.6,
-    13.7,
-    13.1,
-    13.1,
-    13.5,
-    13.3
+    8.2,
+    9.9,
+    11.9,
+    8.6,
+    8.0,
+    11.5,
+    12.2,
+    10.7,
+    14.7,
+    11.5,
+    13.4,
+    16.4
    ],
    "related": [
-    "cek harga oven listrik",
-    "merk oven listrik yang bagus dan hemat listrik",
-    "rekomendasi oven listrik low watt terbaik"
+    "harga oven listrik watt kecil",
+    "rekomendasi oven listrik low watt terbaik",
+    "merk oven listrik yang bagus dan hemat listrik"
    ],
    "commission": 5,
    "competition": "medium",
    "content": 4,
    "why": [
-    "Christmas in 5 days"
+    "New Year in 5 days"
    ],
    "rank": 7
   },
   {
-   "keyword": "rak dinding",
+   "keyword": "lampu led strip",
    "category": "Home decor & tools",
-   "score": 64,
+   "score": 68,
    "parts": {
-    "demand": 11.0,
-    "growth": 22.3,
+    "demand": 12.3,
+    "growth": 23.2,
     "commission": 10.5,
     "competition": 3.0,
-    "content": 8.0,
+    "content": 10.0,
     "season": 9.2
    },
-   "growth_pct": 8,
-   "rising": false,
-   "upcoming": "Christmas",
+   "growth_pct": 47,
+   "rising": true,
+   "upcoming": "New Year",
    "spark": [
-    3.0,
-    5.4,
-    6.2,
-    4.6,
-    5.0,
-    4.8,
-    3.2,
-    8.0,
-    4.6,
-    8.0,
-    7.4,
-    7.2
+    4.0,
+    5.2,
+    5.5,
+    5.7,
+    4.2,
+    1.3,
+    5.2,
+    5.5,
+    5.5,
+    3.3,
+    8.4,
+    8.4
    ],
    "related": [
-    "rak rokok dinding",
-    "rak tv tempel dinding",
-    "rak ambalan dinding"
+    "toko lampu led strip terdekat",
+    "lampu led strip philips",
+    "lampu led strip plafon"
    ],
    "commission": 7,
    "competition": "high",
-   "content": 4,
+   "content": 5,
    "why": [
-    "Christmas in 5 days"
+    "Searches up 47% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "New Year in 5 days"
    ],
    "rank": 8
   }
