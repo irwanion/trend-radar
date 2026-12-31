@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T07:07:51Z",
+ "demo": false,
+ "items": [
+  {
+   "keyword": "kompor portable",
+   "category": "Kitchen appliances",
+   "score": 78,
+   "parts": {
+    "demand": 16.1,
+    "growth": 29.0,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 9.8
+   },
+   "growth_pct": 153,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    13.2,
+    10.8,
+    9.4,
+    12.0,
+    8.7,
+    12.0,
+    12.8,
+    8.5,
+    10.8,
+    15.0,
+    16.7,
+    35.8
+   ],
+   "related": [
+    "merk kompor portable terbaik",
+    "merk kompor portable yang bagus dan awet",
+    "penyewaan kompor portable terdekat"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 153% vs the previous 3 weeks",
+    "New Year in 1 days"
+   ],
+   "rank": 1
+  },
+  {
+   "keyword": "cetakan kue",
+   "category": "Kitchen appliances",
+   "score": 77,
+   "parts": {
+    "demand": 12.9,
+    "growth": 22.3,
+    "commission": 13.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.8
+   },
+   "growth_pct": 69,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    3.7,
+    1.2,
+    4.9,
+    1.2,
+    3.0,
+    1.6,
+    6.7,
+    2.4,
+    2.0,
+    4.1,
+    9.2,
+    8.7
+   ],
+   "related": [
+    "cetakan kue sagu",
+    "toko cetakan kue terdekat",
+    "cetakan kue akar"
+   ],
+   "commission": 9,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 69% vs the previous 3 weeks",
+    "Good commission (~9%, your estimate)",
+    "Very easy to show in a short video",
+    "New Year in 1 days"
+   ],
+   "rank": 2
+  },
+  {
+   "keyword": "wallpaper dinding",
+   "category": "Home decor & tools",
+   "score": 76,
+   "parts": {
+    "demand": 14.2,
+    "growth": 21.3,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.8
+   },
+   "growth_pct": 38,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    7.1,
+    7.5,
+    8.5,
+    12.0,
+    5.1,
+    7.3,
+    9.2,
+    10.4,
+    6.3,
+    9.2,
+    11.0,
+    12.2
+   ],
+   "related": [
+    "toko wallpaper dinding terdekat dari lokasi saya sekarang",
+    "motif wallpaper dinding terbaru",
+    "cara pasang wallpaper dinding yang sudah ada lemnya"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 38% vs the previous 3 weeks",
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "New Year in 1 days"
+   ],
+   "rank": 3
+  },
+  {
+   "keyword": "mixer kue",
+   "category": "Kitchen appliances",
+   "score": 76,
+   "parts": {
+    "demand": 7.7,
+    "growth": 30.0,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.8
+   },
+   "growth_pct": 223,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.9,
+    0.0,
+    0.0,
+    0.0,
+    3.4,
+    3.7
+   ],
+   "related": [
+    "bahan kue nastar 1 kg tanpa mixer"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 223% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "New Year in 1 days"
+   ],
+   "rank": 4
+  },
+  {
+   "keyword": "pohon natal",
+   "category": "Home decor & tools",
+   "score": 75,
+   "parts": {
+    "demand": 19.4,
+    "growth": 15.5,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 9.8
+   },
+   "growth_pct": 7,
+   "rising": false,
+   "upcoming": "New Year",
+   "spark": [
+    7.7,
+    5.9,
+    13.0,
+    18.1,
+    27.9,
+    28.5,
+    43.0,
+    67.9,
+    81.0,
+    81.5,
+    90.4,
+    89.9
+   ],
+   "related": [
+    "jual pohon natal",
+    "pohon natal istana",
+    "ide pohon natal"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "New Year in 1 days"
+   ],
+   "rank": 5
+  },
+  {
+   "keyword": "slow cooker",
+   "category": "Kitchen appliances",
+   "score": 74,
+   "parts": {
+    "demand": 9.0,
+    "growth": 23.2,
+    "commission": 9.0,
+    "competition": 15.0,
+    "content": 8.0,
+    "season": 9.8
+   },
+   "growth_pct": 71,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    1.4,
+    2.4,
+    1.2,
+    0.0,
+    2.6,
+    1.8,
+    0.0,
+    1.4,
+    3.7,
+    0.0,
+    4.5,
+    4.7
+   ],
+   "related": [
+    "slow cooker terbaik",
+    "takahi slow cooker",
+    "slow cooker mpasi"
+   ],
+   "commission": 6,
+   "competition": "low",
+   "content": 4,
+   "why": [
+    "Searches up 71% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "New Year in 1 days"
+   ],
+   "rank": 6
+  },
+  {
+   "keyword": "teko listrik",
+   "category": "Kitchen appliances",
+   "score": 71,
+   "parts": {
+    "demand": 9.7,
+    "growth": 27.1,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 9.8
+   },
+   "growth_pct": 113,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    3.0,
+    0.0,
+    1.2,
+    0.0,
+    1.2,
+    3.0,
+    2.8,
+    1.0,
+    1.2,
+    1.6,
+    4.7,
+    5.3
+   ],
+   "related": [],
+   "commission": 7,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 113% vs the previous 3 weeks",
+    "New Year in 1 days"
+   ],
+   "rank": 7
+  },
+  {
+   "keyword": "rak dinding",
+   "category": "Home decor & tools",
+   "score": 70,
+   "parts": {
+    "demand": 11.0,
+    "growth": 28.1,
+    "commission": 10.5,
+    "competition": 3.0,
+    "content": 8.0,
+    "season": 9.8
+   },
+   "growth_pct": 139,
+   "rising": true,
+   "upcoming": "New Year",
+   "spark": [
+    8.1,
+    8.1,
+    4.3,
+    2.6,
+    4.1,
+    5.5,
+    4.9,
+    6.7,
+    0.0,
+    3.5,
+    7.1,
+    8.5
+   ],
+   "related": [
+    "rak dapur minimalis tempel dinding",
+    "rak dinding informa",
+    "rak dinding tempel tembok"
+   ],
+   "commission": 7,
+   "competition": "high",
+   "content": 4,
+   "why": [
+    "Searches up 139% vs the previous 3 weeks",
+    "New Year in 1 days"
+   ],
+   "rank": 8
+  }
+ ]
+}
