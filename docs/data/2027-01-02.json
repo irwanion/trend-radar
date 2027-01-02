@@ -1,0 +1,355 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:58:59Z",
+ "demo": false,
+ "items": [
+  {
+   "keyword": "kompor portable",
+   "category": "Kitchen appliances",
+   "score": 75,
+   "parts": {
+    "demand": 17.4,
+    "growth": 30.0,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 6.0,
+    "season": 4.2
+   },
+   "growth_pct": 240,
+   "rising": true,
+   "upcoming": "Chinese New Year (approx.)",
+   "spark": [
+    11.7,
+    9.8,
+    11.5,
+    10.0,
+    7.2,
+    11.7,
+    11.7,
+    3.3,
+    11.3,
+    16.8,
+    20.0,
+    54.6
+   ],
+   "related": [
+    "harga sewa kompor portable",
+    "merk kompor portable terbaik",
+    "harga gas kompor portable di indomaret"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 3,
+   "why": [
+    "Searches up 240% vs the previous 3 weeks",
+    "Chinese New Year (approx.) in 35 days"
+   ],
+   "rank": 1
+  },
+  {
+   "keyword": "slow cooker",
+   "category": "Kitchen appliances",
+   "score": 71,
+   "parts": {
+    "demand": 9.0,
+    "growth": 26.1,
+    "commission": 9.0,
+    "competition": 15.0,
+    "content": 8.0,
+    "season": 4.2
+   },
+   "growth_pct": 97,
+   "rising": true,
+   "upcoming": "Chinese New Year (approx.)",
+   "spark": [
+    1.2,
+    3.9,
+    0.0,
+    1.6,
+    0.0,
+    1.4,
+    1.4,
+    0.0,
+    0.0,
+    2.7,
+    4.7,
+    4.9
+   ],
+   "related": [
+    "harga slow cooker",
+    "fungsi slow cooker",
+    "slow cooker emily"
+   ],
+   "commission": 6,
+   "competition": "low",
+   "content": 4,
+   "why": [
+    "Searches up 97% vs the previous 3 weeks",
+    "Low competition (your estimate)",
+    "Chinese New Year (approx.) in 35 days"
+   ],
+   "rank": 2
+  },
+  {
+   "keyword": "mixer kue",
+   "category": "Kitchen appliances",
+   "score": 70,
+   "parts": {
+    "demand": 7.7,
+    "growth": 29.0,
+    "commission": 10.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 4.2
+   },
+   "growth_pct": 200,
+   "rising": true,
+   "upcoming": "Chinese New Year (approx.)",
+   "spark": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    3.6,
+    3.6
+   ],
+   "related": [
+    "resep kue kering tanpa oven dan mixer",
+    "resep kue kastengel 1 kg terigu tanpa mixer",
+    "bahan kue nastar 1 kg tanpa mixer"
+   ],
+   "commission": 7,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 200% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "Chinese New Year (approx.) in 35 days"
+   ],
+   "rank": 3
+  },
+  {
+   "keyword": "cetakan kue",
+   "category": "Kitchen appliances",
+   "score": 70,
+   "parts": {
+    "demand": 12.9,
+    "growth": 21.3,
+    "commission": 13.5,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 4.2
+   },
+   "growth_pct": 40,
+   "rising": true,
+   "upcoming": "Chinese New Year (approx.)",
+   "spark": [
+    1.8,
+    1.4,
+    1.2,
+    7.0,
+    1.2,
+    6.0,
+    6.6,
+    1.2,
+    2.5,
+    5.8,
+    9.5,
+    8.4
+   ],
+   "related": [
+    "cetakan kue putu ayu",
+    "cetakan kue sagu",
+    "cetakan kue akar"
+   ],
+   "commission": 9,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Searches up 40% vs the previous 3 weeks",
+    "Good commission (~9%, your estimate)",
+    "Very easy to show in a short video",
+    "Chinese New Year (approx.) in 35 days"
+   ],
+   "rank": 4
+  },
+  {
+   "keyword": "wallpaper dinding",
+   "category": "Home decor & tools",
+   "score": 69,
+   "parts": {
+    "demand": 14.2,
+    "growth": 20.3,
+    "commission": 12.0,
+    "competition": 8.2,
+    "content": 10.0,
+    "season": 4.2
+   },
+   "growth_pct": 22,
+   "rising": false,
+   "upcoming": "Chinese New Year (approx.)",
+   "spark": [
+    8.4,
+    7.0,
+    7.2,
+    9.7,
+    7.8,
+    12.5,
+    8.0,
+    10.7,
+    7.6,
+    9.5,
+    11.7,
+    11.7
+   ],
+   "related": [
+    "toko wallpaper dinding terdekat dari lokasi saya sekarang",
+    "model wallpaper dinding terbaru",
+    "penjual wallpaper dinding terdekat"
+   ],
+   "commission": 8,
+   "competition": "medium",
+   "content": 5,
+   "why": [
+    "Good commission (~8%, your estimate)",
+    "Very easy to show in a short video",
+    "Chinese New Year (approx.) in 35 days"
+   ],
+   "rank": 5
+  },
+  {
+   "keyword": "juicer",
+   "category": "Kitchen appliances",
+   "score": 67,
+   "parts": {
+    "demand": 10.3,
+    "growth": 27.1,
+    "commission": 9.0,
+    "competition": 8.2,
+    "content": 8.0,
+    "season": 4.2
+   },
+   "growth_pct": 116,
+   "rising": true,
+   "upcoming": "Chinese New Year (approx.)",
+   "spark": [
+    8.0,
+    6.8,
+    4.7,
+    4.1,
+    5.6,
+    4.1,
+    4.7,
+    8.8,
+    1.4,
+    1.4,
+    5.6,
+    6.0
+   ],
+   "related": [
+    "juicer comparison",
+    "juicer for sale",
+    "affordable juicer"
+   ],
+   "commission": 6,
+   "competition": "medium",
+   "content": 4,
+   "why": [
+    "Searches up 116% vs the previous 3 weeks",
+    "Chinese New Year (approx.) in 35 days"
+   ],
+   "rank": 6
+  },
+  {
+   "keyword": "lampu led strip",
+   "category": "Home decor & tools",
+   "score": 63,
+   "parts": {
+    "demand": 12.3,
+    "growth": 23.2,
+    "commission": 10.5,
+    "competition": 3.0,
+    "content": 10.0,
+    "season": 4.2
+   },
+   "growth_pct": 58,
+   "rising": true,
+   "upcoming": "Chinese New Year (approx.)",
+   "spark": [
+    5.8,
+    2.5,
+    4.5,
+    4.5,
+    3.7,
+    6.2,
+    4.5,
+    6.6,
+    4.7,
+    1.9,
+    8.9,
+    8.2
+   ],
+   "related": [
+    "toko lampu led strip terdekat"
+   ],
+   "commission": 7,
+   "competition": "high",
+   "content": 5,
+   "why": [
+    "Searches up 58% vs the previous 3 weeks",
+    "Very easy to show in a short video",
+    "Chinese New Year (approx.) in 35 days"
+   ],
+   "rank": 7
+  },
+  {
+   "keyword": "rak dinding",
+   "category": "Home decor & tools",
+   "score": 60,
+   "parts": {
+    "demand": 11.6,
+    "growth": 22.3,
+    "commission": 10.5,
+    "competition": 3.0,
+    "content": 8.0,
+    "season": 4.2
+   },
+   "growth_pct": 46,
+   "rising": true,
+   "upcoming": "Chinese New Year (approx.)",
+   "spark": [
+    5.4,
+    5.3,
+    2.3,
+    4.3,
+    2.3,
+    5.4,
+    4.3,
+    5.4,
+    3.7,
+    4.9,
+    7.4,
+    7.8
+   ],
+   "related": [
+    "rak dapur minimalis tempel dinding",
+    "rak dinding informa",
+    "rak ambalan dinding"
+   ],
+   "commission": 7,
+   "competition": "high",
+   "content": 4,
+   "why": [
+    "Searches up 46% vs the previous 3 weeks",
+    "Chinese New Year (approx.) in 35 days"
+   ],
+   "rank": 8
+  }
+ ]
+}
